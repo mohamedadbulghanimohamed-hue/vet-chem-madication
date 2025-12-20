@@ -28,7 +28,7 @@ body {
 .slider img {
   height: 100%;
   position: absolute;
-  width: 650px;
+  width: 500px;
   left: 50%;
   transform: translateX(-50%);
   border-radius: 10px;
@@ -63,7 +63,7 @@ body {
   flex-wrap: wrap;
 }
 .main .products .product {
-  width: 400px;
+  width: 300px;
   border-radius: 10px;
   transform: translate(-120px, 50px);
   transition: 0.5s;
@@ -76,7 +76,8 @@ body {
   transition: 0.5s;
 }
 .main .products .text {
-  padding: 20px;
+  padding: 15px 20px;
+  line-height: 1.5;
 }
 .main .product h2 {
   margin: 0;
@@ -106,5 +107,8 @@ width: 300px;
   font-size: 2.3em;
   margin-bottom: 40px;
   padding: 12px 20px;
+}
+.main .products .product {
+  width: 400px;
 }
 }
